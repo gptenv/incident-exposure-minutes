@@ -1,0 +1,46 @@
+{
+  "request": {
+    "segments": [
+      {
+        "id": "north",
+        "seats": 20
+      },
+      {
+        "id": "south",
+        "seats": 3
+      }
+    ],
+    "intervals": [
+      {
+        "segment": "north",
+        "start_minute": 15,
+        "end_minute": 25
+      },
+      {
+        "segment": "north",
+        "start_minute": 10,
+        "end_minute": 20
+      },
+      {
+        "segment": "south",
+        "start_minute": 12,
+        "end_minute": 13
+      }
+    ]
+  },
+  "result": {
+    "total_seat_minutes": 303,
+    "segments": [
+      {
+        "id": "north",
+        "affected_minutes": 15,
+        "seat_minutes": 300
+      },
+      {
+        "id": "south",
+        "affected_minutes": 1,
+        "seat_minutes": 3
+      }
+    ]
+  }
+}
